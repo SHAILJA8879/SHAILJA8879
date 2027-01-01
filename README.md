@@ -7,7 +7,7 @@
   <img src="./dark.svg" alt="Developer profile banner" width="100%">
 </p>
 
-<h1 align="center">Hi, I'm [YOUR NAME] 👋</h1>
+<h1 align="center">Hi, I'm LEOXOEL 👋</h1>
 
 <p align="center">
   <b>[Your role / headline — e.g. Computer Science Student | Aspiring Software Developer]</b>
@@ -40,7 +40,7 @@
 | Project | Description |
 |---|---|
 | [Hand Written Digital Recognition](https://github.com/SHAILJA8879/Handwritten-digit-recognition.git) | [A machine learning/deep learning project for classifying handwritten digits (0–9) using Python and the MNIST dataset. It includes data preprocessing, neural network model training and evaluation, and digit prediction on image inputs.] |
-| [Cosmos Watch](https://github.com/SHAILJA8879/cosmos-watch.git)) | [Cosmos Watch is a space-inspired interface/application designed to visualize cosmic events and celestial data in a clean, dark-themed layout.] |
+| [Cosmos Watch](https://github.com/SHAILJA8879/cosmos-watch.git) | [Cosmos Watch is a space-inspired interface/application designed to visualize cosmic events and celestial data in a clean, dark-themed layout.] |
 
 ## GitHub Activity
 
