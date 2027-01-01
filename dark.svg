@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430" role="img" aria-label="Editable developer profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#101b32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54d6e8"/>
+      <stop offset="1" stop-color="#9b8cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="1164" height="414" rx="22" fill="url(#bg)" stroke="#24445b"/>
+  <g opacity=".18" stroke="#54d6e8" stroke-width="1">
+    <path d="M30 80H1150 M30 130H1150 M30 180H1150 M30 230H1150 M30 280H1150 M30 330H1150"/>
+    <path d="M100 25V405 M200 25V405 M300 25V405 M400 25V405 M500 25V405 M600 25V405 M700 25V405 M800 25V405 M900 25V405 M1000 25V405 M1100 25V405"/>
+  </g>
+  <rect x="30" y="30" width="1120" height="40" rx="10" fill="#0d1b2d" stroke="#24445b"/>
+  <circle cx="52" cy="50" r="5" fill="#ff6b6b"/><circle cx="70" cy="50" r="5" fill="#f6c453"/><circle cx="88" cy="50" r="5" fill="#52c98a"/>
+  <text x="110" y="55" fill="#9bb0c5" font-family="monospace" font-size="14">profile / README.md</text>
+  <text x="1118" y="55" text-anchor="end" fill="#54d6e8" font-family="monospace" font-size="13">● ONLINE</text>
+  <rect x="30" y="90" width="390" height="300" rx="16" fill="#0d1b2d" stroke="#24445b"/>
+  <text x="58" y="126" fill="#54d6e8" font-family="monospace" font-size="13" letter-spacing="2">VISUAL.MAP</text>
+  <rect x="58" y="150" width="334" height="150" rx="12" fill="none" stroke="#24445b" stroke-dasharray="4 6"/>
+  <g fill="#54d6e8" font-family="monospace" font-size="12" opacity=".8">
+    <text x="82" y="185">01  &lt; learn / build / repeat &gt;</text>
+    <text x="82" y="212">02  [ curiosity ]</text>
+    <text x="82" y="239">03  [ problem solving ]</text>
+    <text x="82" y="266">04  [ open to learning ]</text>
+  </g>
+  <text x="58" y="340" fill="#f3f8ff" font-family="monospace" font-size="15">~/profile $ keep_building</text>
+  <rect x="440" y="90" width="710" height="300" rx="16" fill="#0d1b2d" stroke="#24445b"/>
+  <text x="472" y="126" fill="#54d6e8" font-family="monospace" font-size="13" letter-spacing="2">SYSTEM.INFO</text>
+  <text x="472" y="178" fill="#f3f8ff" font-family="sans-serif" font-size="38" font-weight="700">[ YOUR NAME ]</text>
+  <rect x="472" y="194" width="5" height="30" rx="2" fill="url(#accent)"/>
+  <text x="492" y="216" fill="#9b8cff" font-family="monospace" font-size="18">[ YOUR ROLE / HEADLINE ]</text>
+  <text x="472" y="260" fill="#9bb0c5" font-family="monospace" font-size="14">&gt; FOCUS</text>
+  <text x="610" y="260" fill="#f3f8ff" font-family="monospace" font-size="14">[ YOUR MAIN INTERESTS ]</text>
+  <text x="472" y="292" fill="#9bb0c5" font-family="monospace" font-size="14">&gt; STACK</text>
+  <text x="610" y="292" fill="#f3f8ff" font-family="monospace" font-size="14">[ YOUR TECHNOLOGIES ]</text>
+  <text x="472" y="324" fill="#9bb0c5" font-family="monospace" font-size="14">&gt; BUILDING</text>
+  <text x="610" y="324" fill="#f3f8ff" font-family="monospace" font-size="14">[ YOUR CURRENT PROJECT ]</text>
+  <path d="M472 354H1118" stroke="#24445b"/>
+  <text x="472" y="375" fill="#54d6e8" font-family="monospace" font-size="13">status: learning • creating • improving</text>
+</svg>
