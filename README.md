@@ -1,30 +1,39 @@
-<!-- Animated Terminal Hero Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg" />
-  <img src="./dark.svg" alt="Shailja Sharma - AI & Software Developer" width="100%" />
-</picture>
+name: Generate Contribution Snake
 
-<h2 align="center">GitHub Contributions</h2>
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/SHAILJA8879/github-snake/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/SHAILJA8879/github-snake/output/github-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/SHAILJA8879/github-snake/output/github-snake.svg"
-      alt="GitHub Contribution Snake"
-      width="100%"
-    />
-  </picture>
-</p>
+on:
+  schedule:
+    # Runs every day at midnight UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-<!-- Animated Terminal Hero Banner (Dark / Light auto-switch) -->
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate GitHub Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: SHAILJA8879
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+          <!-- Animated Terminal Hero Banner (Dark / Light auto-switch) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./light.svg" />
