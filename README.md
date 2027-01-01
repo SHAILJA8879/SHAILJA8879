@@ -21,11 +21,11 @@
 
 ## About Me
 
-- 🎓 [Your education / current learning focus]
-- 💻 Currently exploring: [Your technologies or subjects]
-- 🔭 Working on: [A project you are actually building]
-- 🌱 Learning: [A skill you are currently learning]
-- 💬 Ask me about: [Topics you can comfortably discuss]
+- 🎓 B.TECH IN COMPUTER SCIENCE AND ENGINEERING
+- 💻 Currently exploring: EXPLORING ARTIFICIAL INTELLIGENCE
+- 🔭 Working on: FINAL YEAR PROJECT
+- 🌱 Learning: ARTIFICIAL INTELLIGENCE ENGINEER
+- 💬 Ask me about: ANYTHING RELATED TO ARTIFICIAL INTELLIGENCE
 
 ## Tech Stack
 
@@ -39,8 +39,8 @@
 <!-- Replace these examples with real repositories. Delete this section if you have none yet. -->
 | Project | Description |
 |---|---|
-| [Project Name](YOUR_REPOSITORY_URL) | [One short, factual description.] |
-| [Project Name](YOUR_REPOSITORY_URL) | [One short, factual description.] |
+| [Hand Written Digital Recognition](https://github.com/SHAILJA8879/Handwritten-digit-recognition.git) | [A machine learning/deep learning project for classifying handwritten digits (0–9) using Python and the MNIST dataset. It includes data preprocessing, neural network model training and evaluation, and digit prediction on image inputs.] |
+| [Cosmos Watch](https://github.com/SHAILJA8879/cosmos-watch.git)) | [Cosmos Watch is a space-inspired interface/application designed to visualize cosmic events and celestial data in a clean, dark-themed layout.] |
 
 ## GitHub Activity
 
@@ -64,9 +64,9 @@
 ## Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> ·
-  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> ·
-  <a href="mailto:YOUR_EMAIL">Email</a>
+  <a href="www.linkedin.com/in/shailja-sharma111406">LinkedIn</a> ·
+  <a href="https://github.com/SHAILJA8879/PORTFOLIO.git">Portfolio</a> ·
+  <a href="shailja.141106@gmail.com">Email</a>
 </p>
 
 <p align="center">
